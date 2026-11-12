@@ -312,13 +312,13 @@ BOM
             <dependency>
                 <groupId>org.apache.zookeeper</groupId>
                 <artifactId>zookeeper</artifactId>
-                <version>3.9.5</version>
+                <version>3.9.7</version>
             </dependency>
 
             <dependency>
                 <groupId>org.apache.zookeeper</groupId>
                 <artifactId>zookeeper-jute</artifactId>
-                <version>3.9.5</version>
+                <version>3.9.7</version>
             </dependency>
 
             <dependency>
@@ -424,6 +424,24 @@ BOM
                 <artifactId>ssm</artifactId>
                 <version>${awsjavasdk.version}</version>
             </dependency>
+        
+            <dependency>
+                <groupId>software.amazon.awssdk</groupId>
+                <artifactId>sso</artifactId>
+                <version>${awsjavasdk.version}</version>
+            </dependency>
+        
+            <dependency>
+                <groupId>software.amazon.awssdk</groupId>
+                <artifactId>ssoidc</artifactId>
+                <version>${awsjavasdk.version}</version>
+            </dependency>
+        
+            <dependency>
+                <groupId>software.amazon.awssdk</groupId>
+                <artifactId>sts</artifactId>
+                <version>${awsjavasdk.version}</version>
+            </dependency>
 
             <dependency>
                 <groupId>software.amazon.awssdk</groupId>
@@ -442,7 +460,7 @@ BOM
                 <artifactId>transfer</artifactId>
                 <version>${awsjavasdk.version}</version>
             </dependency>
-
+        
             <dependency>
                 <groupId>xalan</groupId>
                 <artifactId>serializer</artifactId>
