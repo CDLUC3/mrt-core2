@@ -16,14 +16,14 @@
     
     <!-- force UTF-8 -->
     <properties>
-        <docker.maven.plugin.version>0.48.1</docker.maven.plugin.version>
-        <jacoco.maven.plugin.version>0.8.13</jacoco.maven.plugin.version>
-        <maven.assembly.plugin.version>3.7.1</maven.assembly.plugin.version>
+        <docker.maven.plugin.version>0.49.0</docker.maven.plugin.version>
+        <jacoco.maven.plugin.version>0.8.16</jacoco.maven.plugin.version>
+        <maven.assembly.plugin.version>3.8.0</maven.assembly.plugin.version>
         <maven.compiler.release>21</maven.compiler.release>
-        <maven.compiler.plugin.version>3.14.1</maven.compiler.plugin.version>
-        <maven.failsafe.plugin.version>3.5.4</maven.failsafe.plugin.version>
+        <maven.compiler.plugin.version>3.16.0</maven.compiler.plugin.version>
+        <maven.failsafe.plugin.version>3.6.1</maven.failsafe.plugin.version>
         <maven.javadoc.plugin.version>3.12.0</maven.javadoc.plugin.version>
-        <maven.surefire.plugin.version>3.5.4</maven.surefire.plugin.version>
+        <maven.surefire.plugin.version>3.6.1</maven.surefire.plugin.version>
         <maven.war.plugin.version>3.4.0</maven.war.plugin.version>
         <merritt-bom.version>4.8-SNAPSHOT</merritt-bom.version>
         <merritt-cloud.version>4.0-SNAPSHOT</merritt-cloud.version>
