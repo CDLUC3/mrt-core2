@@ -31,6 +31,7 @@ package org.cdlib.mrt.core;
 
 import java.io.File;
 import java.io.Serializable;
+import java.net.URI;
 import java.net.URL;
 import java.util.HashSet;
 import java.util.Date;
@@ -260,7 +261,10 @@ public class FileComponent
         }
 
         try {
-            setURL(new URL(linkS));
+            System.out.println("FileComponent linkS:" + linkS);
+            URI linkI = new URI(linkS);
+            setURL(linkI.toURL());
+            //setURL(new URL(linkS));
 
         } catch (Exception ex) {
             throw new TException.INVALID_DATA_FORMAT(MESSAGE + "setLink fails: URL invalid:" + linkS + ". Exception:" + ex);
