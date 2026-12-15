@@ -35,7 +35,7 @@ phases:
     commands:
     - mvn -ntp -Pparent clean deploy
     - mvn clean deploy -f reflect/pom.xml 
-    - mvn -ntp clean install 
+    - mvn -B -ntp clean install 
     - mvn deploy:deploy-file -Durl=${CODEARTIFACT_URL} -DrepositoryId=cdlib-uc3-mrt-uc3-mrt-java -Dfile=$(ls core/target/mrt-core-*.jar)
     - |
       for pkg in mrt-core mrt-core-util mrt-parent-properties mrt-reflectoring-bom
